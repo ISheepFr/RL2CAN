@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CAN2RL", "CAN2RL.vcxproj", "{4DB5C9BF-1129-4883-AA96-8EFB126AC7BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DB5C9BF-1129-4883-AA96-8EFB126AC7BA}.Release|x64.ActiveCfg = Release|x64
+		{4DB5C9BF-1129-4883-AA96-8EFB126AC7BA}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F38075D2-79D7-4E21-9E92-3767E10B346A}
+	EndGlobalSection
+EndGlobal
